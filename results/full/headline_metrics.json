@@ -1,0 +1,23 @@
+{
+  "run": "full",
+  "n_trials_per_scenario": 500000,
+  "n_batches": 200,
+  "total_exposure_eur": 1282103314.5864286,
+  "n_borrowers": 2000,
+  "rho_base": 0.0,
+  "rho_comparison": 0.15,
+  "var99_base_eur": 17100238.518278815,
+  "var99_comparison_eur": 37520327.11360906,
+  "var99_change_eur": 20420088.595330246,
+  "var99_change_pct": 1.194140571402134,
+  "var99_change_ci95_lo_eur": 20131118.194928,
+  "var99_change_ci95_hi_eur": 20703837.663333137,
+  "var99_change_pct_ci95_lo": 1.1766801334619843,
+  "var99_change_pct_ci95_hi": 1.211531342940399,
+  "ec_base_eur": 9490500.196047463,
+  "ec_comparison_eur": 29910588.79137771,
+  "ec_change_eur": 20420088.595330246,
+  "ec_change_pct": 2.1516346002326263,
+  "ec_change_ci95_lo_eur": 20131118.194928,
+  "ec_change_ci95_hi_eur": 20703837.663333137
+}

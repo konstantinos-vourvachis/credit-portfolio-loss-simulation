@@ -1,0 +1,16 @@
+# FAST SMOKE RUN: pipeline check only. Do not quote these numbers.
+[run]
+name = "smoke"
+portfolio_config = "portfolio.toml"
+seed = 7
+n_trials = 20000
+batch_size = 1000
+rhos = [0.0, 0.05, 0.15, 0.30]
+primary_rho_base = 0.0
+primary_rho_stress = 0.15
+quantile_level = "0.99"
+n_bootstrap = 200
+bootstrap_seed = 11
+pd_stress_factor = 1.5
+pd_stress_cap = 0.9999
+pd_stress_rho = 0.15

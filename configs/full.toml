@@ -1,0 +1,16 @@
+# FULL PUBLISHED RUN.
+[run]
+name = "full"
+portfolio_config = "portfolio.toml"
+seed = 20250101
+n_trials = 500000
+batch_size = 2500            # -> 200 independent batches for the tail bootstrap
+rhos = [0.0, 0.05, 0.15, 0.30]
+primary_rho_base = 0.0
+primary_rho_stress = 0.15
+quantile_level = "0.99"
+n_bootstrap = 2000
+bootstrap_seed = 424242
+pd_stress_factor = 1.5
+pd_stress_cap = 0.9999
+pd_stress_rho = 0.15

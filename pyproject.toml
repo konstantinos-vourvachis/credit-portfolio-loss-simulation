@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "credit-portfolio-loss-simulation"
+version = "1.0.0"
+description = "Synthetic one-year credit portfolio experiment: one-factor Gaussian default model, fixed PDs, varying asset correlation."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+credit-loss-sim = "credit_loss_sim.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

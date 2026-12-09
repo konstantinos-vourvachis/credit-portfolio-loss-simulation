@@ -1,0 +1,53 @@
+# Synthetic portfolio generator parameters (shared by smoke and full runs).
+[portfolio]
+seed = 20240601
+n_borrowers = 2000
+
+# Internal risk grades: 1 = best ... 7 = weakest. `share` = fraction of borrowers
+# (apportioned to exact integer counts by largest remainder). `pd` = grade
+# median one-year PD.
+[[portfolio.grades]]
+grade = 1
+share = 0.08
+pd = 0.0003
+[[portfolio.grades]]
+grade = 2
+share = 0.17
+pd = 0.0010
+[[portfolio.grades]]
+grade = 3
+share = 0.25
+pd = 0.0030
+[[portfolio.grades]]
+grade = 4
+share = 0.25
+pd = 0.0080
+[[portfolio.grades]]
+grade = 5
+share = 0.15
+pd = 0.0200
+[[portfolio.grades]]
+grade = 6
+share = 0.07
+pd = 0.0500
+[[portfolio.grades]]
+grade = 7
+share = 0.03
+pd = 0.1200
+
+[portfolio.pd_noise]          # borrower PD = grade PD * lognormal(0, sigma), clipped
+sigma = 0.25
+pd_min = 0.0001
+pd_max = 0.5
+
+[portfolio.ead]               # EAD (EUR) ~ lognormal(ln(median), sigma), clipped
+median = 400000.0
+sigma = 1.0
+min = 20000.0
+max = 25000000.0
+
+[portfolio.lgd]               # LGD ~ Beta(alpha, beta), clipped (mean = a/(a+b) = 0.45)
+alpha = 2.25
+beta = 2.75
+min = 0.05
+max = 0.95
